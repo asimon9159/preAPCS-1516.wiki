@@ -1,5 +1,3 @@
-Welcome to the preAPCS-1516 wiki!
-
 Journal:
 -What is a commandline?
 A commandline is a horizontal line that is numbered depending on where in the script it is.
