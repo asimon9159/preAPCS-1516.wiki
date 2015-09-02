@@ -7,8 +7,8 @@ Creativity is the use of the imagination or original ideas, especially in the pr
 We practice the behaviors of creativity by expressing our ideas through one's actions, words, ideas/thoughts, etc. 
 
 -What is a specific process to creativity? 
-Step one: Mental State Shift - in which creativity moves/shifts one's mental state into something that can promote creativity.
-Step two: Problem reframing
-Step three: Multiple idea facilitation
-Step four: Inducing change of perspective
-Step five: Think of multiple other outcomes
+Step one: Brainstorm
+Step two: Generate solutions
+Step three: Decide the course of action
+Step four: Implement the solutions
+Step five: Evaluate the solution
