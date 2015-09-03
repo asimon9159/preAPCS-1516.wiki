@@ -1,0 +1,4 @@
+Amanda Simon's Journal Period 7:
+
+-Given what we have discussed about the steps of problem solving - what do you predict are the expectations regarding problem solving and writing programs in this class? Why?
+Expectations regarding problem solving and writing programs in this class is that you define the problem, in which then you can either ask a neighbor on the problem or you can generate solutions, identify what your goal is, make an outline, decide the course of action, implement the solution, then evaluate the solution. The expectations regarding problem solving and writing programs in this class is because it will show how much you know and how well you can help others based on your knowledge, which can also lead to tinkering.
